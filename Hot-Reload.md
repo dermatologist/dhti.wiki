@@ -3,3 +3,6 @@
 
 ### 🔄 While developing you can copy the dist folder to a running container for testing
 `dhti-cli conch dev -d ../openmrs-esm-dhti-template -n openmrs-esm-dhti-template -c dhti-frontend-1`
+
+### 🔄 Copy a new bootstrap file to a running elixir for configuration
+`dhti-cli docker bootstrap -f ~/bootstrap.py -c dhti-langserve-1`
