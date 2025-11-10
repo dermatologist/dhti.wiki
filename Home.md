@@ -21,6 +21,7 @@
 
 ### [[Test using CDS Hook sandbox|https://github.com/dermatologist/cds-hooks-sandbox]]
 
+### [[Hot Reload]]
 
 ### [[List of open-source elixirs]]
 
