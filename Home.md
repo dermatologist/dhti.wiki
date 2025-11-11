@@ -6,6 +6,7 @@ Welcome to the DHTI wiki. Use the sections below to explore concepts, architectu
 Quickstart to compose the stack, install modules, and run the demo.
 
 ## [[Configuration]]
+Swap LLMs and change hyperparameters and other configurations.
 
 ## [[DHTI CLI]]
 Command reference and common flows for the `dhti-cli`.
