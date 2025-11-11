@@ -5,6 +5,7 @@ Welcome to the DHTI wiki. Use the sections below to explore concepts, architectu
 ## [[Getting Started]]
 Quickstart to compose the stack, install modules, and run the demo.
 
+## [[Configuration]]
 
 ## [[DHTI CLI]]
 Command reference and common flows for the `dhti-cli`.
