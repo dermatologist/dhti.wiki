@@ -6,7 +6,9 @@ This page explains how to configure LLMs, vector databases, and other settings i
 
 ### 1. Main Configuration File: `bootstrap.py`
 
-The main configuration file for elixirs is `~/dhti/elixir/app/bootstrap.py`. This file overrides any modular or default settings. Use it to:
+_**NOTE: The [[template elixir|https://github.com/dermatologist/dhti-elixir-template]] is already configured to look for Google Gemini and OpenAI. [[See the template's default Bootstrap file|https://github.com/dermatologist/dhti-elixir-template/blob/develop/src/dhti_elixir_template/bootstrap.py]]**_
+
+The main configuration file for all installed elixirs is `~/dhti/elixir/app/bootstrap.py`. This file overrides any modular or default settings (as in the template elixir above). Use it to:
 
 - Swap LLM providers (Ollama, OpenAI, Gemini, etc.)
 - Change model names, hyperparameters, or prompt templates
@@ -24,7 +26,7 @@ def bootstrap():
 		di["main_prompt"] = PromptTemplate.from_template(
 				"Summarize the following in 100 words: {input}"
 		)
-		di["main_llm"] = llm
+		di["template_main_llm"] = llm
 ```
 
 **Tip:** After editing, apply the new config with:
