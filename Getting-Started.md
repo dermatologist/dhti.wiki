@@ -9,6 +9,18 @@
 
 No API keys needed for the demo (uses a mock LLM).
 
+### Watch this video
+
+[![DHTI](https://img.youtube.com/vi/5jFFe3wqKM0/0.jpg)](https://www.youtube.com/watch?v=5jFFe3wqKM0)
+
+## Ultra-quick start (1 minute)
+
+```
+git clone https://github.com/dermatologist/dhti.git
+cd dhti
+./demo.sh
+```
+
 ## Quickstart (10 Minutes)
 ```bash
 # 1. Inspect CLI commands
