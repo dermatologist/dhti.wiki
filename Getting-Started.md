@@ -67,6 +67,7 @@ npx dhti-cli docker -d
 - Explore [[Architecture]] for system internals.
 - Build new elixirs: [[Scaffolding an Elixir]].
 - Browse community modules: [[List of open-source elixirs]] and [[List of open-source conchs]].
+- Try advanced features: [[DOCKTOR]], [[Medplum]], [[Synthetic Data]], and [[MCP Agent]].
 
 ### See it in action with these steps:
 

@@ -41,6 +41,21 @@ Community-maintained catalogue of elixirs.
 ### [[List of open-source conchs]]
 Community-maintained catalogue of conchs.
 
+
+## Advanced & New Features
+
+### [[DOCKTOR]]
+Plug in traditional ML models and external tools using MCPX.
+
+### [[Medplum]]
+Use Medplum as an alternative, user-friendly FHIR server.
+
+### [[Synthetic Data]]
+Generate realistic test patients with Synthea or load MIMIC data.
+
+### [[MCP Agent]]
+Deploy smart agents that can use tools to solve clinical problems.
+
 ---
 
 ![CDS Hooks Sandbox](https://github.com/dermatologist/dhti/blob/develop/notes/cds-hook-sandbox.jpg)
