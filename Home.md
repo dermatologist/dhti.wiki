@@ -10,19 +10,16 @@ Swap LLMs and change hyperparameters and other configurations.
 
 ## [[DHTI CLI]]
 Command reference and common flows for the `dhti-cli`.
-
+- [[Compose]]: detailed guide for `docker-compose` generation.
 
 ## [[Architecture]]
 System components, data flow and design principles.
 
-
 ## [[Elixirs]]
 Backend GenAI apps hosted on LangServe.
 
-
 ### [[Scaffolding an Elixir]] with [[cookie-cutter|https://github.com/dermatologist/cookiecutter-uv]]
 Generate a new elixir project with best practices.
-
 
 ## [[Conchs]]
 UI modules (OpenMRS O3 ESMs or CDS Hooks clients) that interact with elixirs.
@@ -37,12 +34,13 @@ Tips to sync code into running containers during development.
 ### [[List of open-source elixirs]]
 Community-maintained catalogue of elixirs.
 
-
 ### [[List of open-source conchs]]
 Community-maintained catalogue of conchs.
 
-
 ## Advanced & New Features
+
+### [[Vibe Coding]] and Agent Skills
+Build apps by describing them. Learn how to use `start-dhti skill` and AI coding assistants.
 
 ### [[DOCKTOR]]
 Plug in traditional ML models and external tools using MCPX.
@@ -51,7 +49,8 @@ Plug in traditional ML models and external tools using MCPX.
 Use Medplum as an alternative, user-friendly FHIR server.
 
 ### [[Synthetic Data]]
-Generate realistic test patients with Synthea or load MIMIC data.
+- [[Synthea]]: Generate realistic test patients using the Synthea tool.
+- Load MIMIC data for research.
 
 ### [[MCP Agent]]
 Deploy smart agents that can use tools to solve clinical problems.

@@ -16,24 +16,36 @@ npx dhti-cli help
 - **Bootstrap**: Runtime configuration (models, hyperparameters, etc.) injected without rebuilding.
 
 ## Commands Overview
+For detailed usage, see the specific pages:
+-   **[[Compose]]**: `dhti-cli compose`
+-   **[[Synthea]]**: `dhti-cli synthea`
+
 ### Compose Commands
-- `npx dhti-cli compose add -m openmrs -m langserve [ -m ollama -m redis -m neo4j -m langfuse -m cqlFhir -m mcpFhir ]`
+- `npx dhti-cli compose add -m openmrs -m langserve [ ... ]`
   Adds modules to `~/dhti/docker-compose.yml`.
 - `npx dhti-cli compose read`  Displays the generated compose file.
 
 ### Elixir Commands
 - `npx dhti-cli elixir install -g <git_url> -n <name>` Install an elixir from Git.
 - `npx dhti-cli elixir dev -d <path_to_elixir_src> -n <name> -c <container>` Sync code (hot-reload like) into running container.
+- `npx dhti-cli elixir init` Initialize new project.
 
 ### Conch Commands
 - `npx dhti-cli conch install -g <git_url> -n <name>` Install a conch (OpenMRS O3 ESM or CDS client).
 - `npx dhti-cli conch dev -d <path_to_conch_dist> -n <name> -c <container>` Copy built dist into running frontend container.
+- `npx dhti-cli conch start -n <name>` Start a conch.
 
 ### Docker Commands
 - `npx dhti-cli docker -u`  Start (up) all services in compose.
 - `npx dhti-cli docker -d`  Stop & remove containers.
 - `npx dhti-cli docker -n <image_name> -t elixir|conch` Build an image from installed module.
 - `npx dhti-cli docker bootstrap -f <bootstrap.py> -c <container>` Inject new bootstrap config.
+
+### Other Commands
+-   **docktor**: Manage ML inference containers. See [[DOCKTOR]].
+-   **synthetic**: Generate synthetic data using LLM prompts. See [[Synthetic Data]].
+-   **mimic**: Submit FHIR requests/tests.
+-   **plugins**: Manage CLI plugins.
 
 ## Typical Workflow
 1. Create compose: `npx dhti-cli compose add -m openmrs -m langserve -m redis -m ollama`
@@ -55,6 +67,8 @@ npx dhti-cli help
 | neo4j | Graph analytics & relationships |
 | cqlFhir | HAPI FHIR server with CQL support |
 | mcpFhir | MCP tool server exposing FHIR utilities |
+| mcpx | MCP Gateway for connecting tools |
+| docktor | Traditional ML model containers |
 
 ## Tips
 - Use small, focused elixirs—each with a single responsibility.
